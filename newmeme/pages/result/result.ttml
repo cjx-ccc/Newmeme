@@ -1,0 +1,19 @@
+<view class="page">
+
+    <view class="card">
+      <view class="title">模板</view>
+      <image src="{{templateImg}}" class="img" mode="aspectFit" />
+    </view>
+  
+    <view class="card">
+      <view class="title">生成结果</view>
+      <image src="{{userImg}}" class="img" mode="aspectFit" />
+    </view>
+  
+    <button class="save" bindtap="save">
+        保存到相册
+      </button>
+      
+  
+  </view>
+  

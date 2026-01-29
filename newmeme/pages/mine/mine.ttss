@@ -1,0 +1,12 @@
+.mine {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.text {
+  font-size: 32rpx;
+  color: #333;
+}

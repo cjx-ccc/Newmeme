@@ -1,0 +1,40 @@
+.container {
+  background: #000;
+  min-height: 100vh;
+}
+
+/* 外层：控制行 */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 16rpx;
+  box-sizing: border-box;
+}
+
+/* 每个卡片 */
+.card {
+  width: 50%;              /* 🔥 决定一行 2 个 */
+  padding: 8rpx;
+  box-sizing: border-box;
+}
+
+/* 图片高度自适应 */
+.cover {
+  width: 100%;
+  display: block;
+  border-radius: 12rpx;
+  background: #222;
+}
+
+/* 文本 */
+.card-title {
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: #9cf808;
+}
+
+.card-used {
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: #999;
+}

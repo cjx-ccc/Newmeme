@@ -1,0 +1,12 @@
+/* ===== 全局黑色背景 ===== */
+page {
+    background: #121212;
+    min-height: 100%;
+    color: #ffffff;
+  }
+  
+  /* 防止某些 view 默认白底 */
+  view {
+    box-sizing: border-box;
+  }
+  

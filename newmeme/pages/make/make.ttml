@@ -1,0 +1,30 @@
+<view class="page">
+
+    <image class="template-img" src="{{templateImg}}" mode="aspectFill" />
+
+    <view class="upload-divider">
+        <view class="upload-title"> 图片上传（1/1）</view>
+        <view class="upload-sub"> 图片一</view>
+      </view>
+  
+    <view class="upload-box" bindtap="chooseImage">
+      <image
+        tt:if="{{userImg}}"
+        src="{{userImg}}"
+        class="preview"
+        mode="aspectFit"
+      />
+      <view tt:else class="placeholder">选择图片</view>
+    </view>
+  
+    <button
+      class="generate"
+      loading="{{loading}}"
+      disabled="{{loading}}"
+      bindtap="generate"
+    >
+      {{loading ? "生成中..." : "一键生成"}}
+    </button>
+  
+  </view>
+  
